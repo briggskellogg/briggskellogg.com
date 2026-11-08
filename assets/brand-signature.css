@@ -1,0 +1,44 @@
+/* Original transparent BK signature, in the three supplied brand colors. */
+.home .logo img {
+    display:block;
+    width:180px;
+    height:120px;
+    object-fit:contain;
+}
+.essay-home-mark {
+    display:grid;
+    place-items:center;
+    width:72px;
+    height:48px;
+}
+.essay-home-mark img {
+    display:block;
+    visibility:visible;
+    width:72px;
+    height:48px;
+    object-fit:contain;
+    content:url('/assets/brand/briggs-signature-black.png');
+}
+/* Use the actual artwork rather than recoloring it through the old mask. */
+.essay-home-mark::before,
+.essay-home-mark::after { content:none; }
+.reading-theme-toggle { left:110px; }
+@media(prefers-color-scheme:dark) {
+    :root:not([data-reading-theme="light"]) .essay-home-mark img {
+        content:url('/assets/brand/briggs-signature-cream.png');
+    }
+}
+:root[data-reading-theme="dark"] .essay-home-mark img {
+    content:url('/assets/brand/briggs-signature-cream.png');
+}
+:root[data-reading-theme="light"] .essay-home-mark img {
+    content:url('/assets/brand/briggs-signature-black.png');
+}
+@media(max-width:600px) {
+    .essay-home-mark { width:60px; height:44px; }
+    .essay-home-mark img { width:60px; height:40px; }
+    .reading-theme-toggle { left:86px; top:24px; }
+}
+@media(max-width:480px) {
+    .home .logo img { width:clamp(108px,16vh,138px); height:auto; aspect-ratio:3 / 2; }
+}
