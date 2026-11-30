@@ -1,44 +1,44 @@
-/* Original transparent BK signature, in the three supplied brand colors. */
+/* Final BK mark (square), in the three supplied brand colors. */
 .home .logo img {
     display:block;
-    width:180px;
-    height:120px;
+    width:140px;
+    height:140px;
     object-fit:contain;
 }
 .essay-home-mark {
     display:grid;
     place-items:center;
-    width:72px;
+    width:48px;
     height:48px;
 }
 .essay-home-mark img {
     display:block;
     visibility:visible;
-    width:72px;
+    width:48px;
     height:48px;
     object-fit:contain;
-    content:url('/assets/brand/briggs-signature-black.png');
+    content:url('/assets/brand/briggs-signature-black.png?v=2');
 }
 /* Use the actual artwork rather than recoloring it through the old mask. */
 .essay-home-mark::before,
 .essay-home-mark::after { content:none; }
-.reading-theme-toggle { left:110px; }
+.reading-theme-toggle { left:86px; }
 @media(prefers-color-scheme:dark) {
     :root:not([data-reading-theme="light"]) .essay-home-mark img {
-        content:url('/assets/brand/briggs-signature-cream.png');
+        content:url('/assets/brand/briggs-signature-cream.png?v=2');
     }
 }
 :root[data-reading-theme="dark"] .essay-home-mark img {
-    content:url('/assets/brand/briggs-signature-cream.png');
+    content:url('/assets/brand/briggs-signature-cream.png?v=2');
 }
 :root[data-reading-theme="light"] .essay-home-mark img {
-    content:url('/assets/brand/briggs-signature-black.png');
+    content:url('/assets/brand/briggs-signature-black.png?v=2');
 }
 @media(max-width:600px) {
-    .essay-home-mark { width:60px; height:44px; }
-    .essay-home-mark img { width:60px; height:40px; }
-    .reading-theme-toggle { left:86px; top:24px; }
+    .essay-home-mark { width:44px; height:44px; }
+    .essay-home-mark img { width:40px; height:40px; }
+    .reading-theme-toggle { left:70px; top:24px; }
 }
 @media(max-width:480px) {
-    .home .logo img { width:clamp(108px,16vh,138px); height:auto; aspect-ratio:3 / 2; }
+    .home .logo img { width:clamp(108px,16vh,138px); height:auto; aspect-ratio:1 / 1; }
 }
